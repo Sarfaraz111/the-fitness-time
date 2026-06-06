@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - THE FITNESS TIME GYM</title>
+    <meta name="description" content="Get in touch with The Fitness Time Gym in Nazimabad, Karachi. Contact phone details, WhatsApp lines, business operating hours, and live navigation directions.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="membership.html">Membership</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero Banner -->
+    <header class="page-header" style="background-image: url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&q=80&w=1600');">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 0;">
+                <span class="section-label">Find Us</span>
+                <h2>Contact Our Gym</h2>
+                <p>Have inquiry parameters? Reach out directly via our physical desk coordinates, WhatsApp chats, or form inputs.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact details and form -->
+    <section style="padding: 100px 0; background: var(--dark-bg);">
+        <div class="container">
+            <div class="grid-2">
+                <!-- Info cards column -->
+                <div style="display: flex; flex-direction: column; gap: 30px;">
+                    <h3 style="font-size: 32px; text-transform: uppercase; line-height: 1.2; margin-bottom: 10px;">Get In Touch Directly</h3>
+                    
+                    <div style="display: flex; flex-direction: column; gap: 25px;">
+                        <!-- Address -->
+                        <div class="card-luxury" style="display: flex; gap: 20px; align-items: start; padding: 30px;">
+                            <i class="fas fa-map-marker-alt" style="color: var(--primary-red); font-size: 26px; margin-top: 5px;"></i>
+                            <div>
+                                <h4 style="font-size: 18px; margin-bottom: 8px; text-transform: uppercase;">Address</h4>
+                                <p style="color: var(--muted-text); font-size: 14px; line-height: 1.6;">
+                                    2 K 1/3, near Major Ziauddin School Rd,<br>
+                                    Nazimabad Number 2 Block 2 Nazimabad,<br>
+                                    Karachi, 74400, Pakistan
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="card-luxury" style="display: flex; gap: 20px; align-items: start; padding: 30px;">
+                            <i class="fas fa-phone" style="color: var(--primary-red); font-size: 26px; margin-top: 5px;"></i>
+                            <div>
+                                <h4 style="font-size: 18px; margin-bottom: 8px; text-transform: uppercase;">Call Desk</h4>
+                                <p style="color: var(--muted-text); font-size: 14px;"><a href="tel:+923322291966" style="color: var(--muted-text); text-decoration: none; font-weight: 600;">+92 332 2291966</a></p>
+                            </div>
+                        </div>
+
+                        <!-- WhatsApp -->
+                        <div class="card-luxury" style="display: flex; gap: 20px; align-items: start; padding: 30px;">
+                            <i class="fab fa-whatsapp" style="color: var(--primary-red); font-size: 26px; margin-top: 5px;"></i>
+                            <div>
+                                <h4 style="font-size: 18px; margin-bottom: 8px; text-transform: uppercase;">WhatsApp Live</h4>
+                                <p style="color: var(--muted-text); font-size: 14px;"><a href="https://wa.me/923322291966" target="_blank" style="color: var(--muted-text); text-decoration: none; font-weight: 600;">+92 332 2291966 (Instant Chat)</a></p>
+                            </div>
+                        </div>
+
+                        <!-- Hours -->
+                        <div class="card-luxury" style="display: flex; gap: 20px; align-items: start; padding: 30px;">
+                            <i class="fas fa-clock" style="color: var(--primary-red); font-size: 26px; margin-top: 5px;"></i>
+                            <div>
+                                <h4 style="font-size: 18px; margin-bottom: 8px; text-transform: uppercase;">Hours of Operation</h4>
+                                <p style="color: var(--muted-text); font-size: 14px; line-height: 1.5;">Daily: 6:00 AM - 11:30 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form column -->
+                <div class="card-luxury" style="padding: 50px 40px; box-shadow: 0 15px 40px rgba(0,0,0,0.5);">
+                    <h3 style="font-size: 28px; text-transform: uppercase; margin-bottom: 25px;">Send Message via WhatsApp</h3>
+                    <form id="contactForm" onsubmit="submitContactWhatsApp(event)">
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label>Full Name *</label>
+                            <input type="text" placeholder="Enter Full Name" required>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label>Email Address *</label>
+                            <input type="email" placeholder="Enter Email Address" required>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="Enter Phone Number">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label>Subject Topic *</label>
+                            <select id="subject" required>
+                                <option value="">Select Topic</option>
+                                <option value="Membership Plans">Membership Packages</option>
+                                <option value="Personal Training">Personal Coach Bookings</option>
+                                <option value="Facility Tour">Facility Tour Schedule</option>
+                                <option value="Corporate Rates">Corporate & Group Rates</option>
+                                <option value="Feedback">Feedback</option>
+                            </select>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 30px;">
+                            <label>Message Content *</label>
+                            <textarea placeholder="Write message details here..." rows="5" required style="font-family: inherit; resize: vertical;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">SEND MESSAGE TO WHATSAPP</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maps Section -->
+    <section class="location" style="padding: 100px 0; background: var(--secondary-bg);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">COORDINATES</span>
+                <h2>Find Us On The Map</h2>
+                <p>Use coordinates below to generate driving routes or walking paths straight to the gym reception counter.</p>
+            </div>
+            <div class="map-container" style="margin-top: 0; margin-bottom: 0;">
+                <iframe src="https://maps.google.com/maps?q=The%20Fitness%20Time%20Gym%2C%20Block%201%20Nazimabad%2C%20Karachi&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:none;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="The Fitness Time Gym Google Maps Route"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="../index.html" class="logo" style="margin-bottom: 20px; display: inline-flex;">
+                        <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                    </a>
+                    <p>Transform your physique and vitality under certified fitness educators. We deliver a high-energy luxury fitness ecosystem to support result-oriented training.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Subpages</h4>
+                    <ul>
+                        <li><a href="gallery.html">Gallery Tours</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="membership.html#comparison">Plans Table</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Official Contacts</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Block 1, Nazimabad, Karachi</li>
+                        <li><i class="fas fa-phone"></i> +92 332 2291966</li>
+                        <li><i class="fab fa-whatsapp"></i> +92 332 2291966</li>
+                        <li><i class="fas fa-envelope"></i> info@thefitnesstime.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Fitness Time Gym. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        // Hamburger mobile toggle logic
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+                const spans = hamburger.querySelectorAll('span');
+                if (navMenu.classList.contains('active')) {
+                    spans[0].style.transform = 'rotate(45deg) translate(5px, 6px)';
+                    spans[1].style.opacity = '0';
+                    spans[2].style.transform = 'rotate(-45deg) translate(5px, -6px)';
+                } else {
+                    spans[0].style.transform = 'none';
+                    spans[1].style.opacity = '1';
+                    spans[2].style.transform = 'none';
+                }
+            });
+        }
+
+        // WhatsApp direct contact submission logic
+        function submitContactWhatsApp(event) {
+            event.preventDefault();
+            const form = event.target;
+            const name = form.querySelector('input[placeholder="Enter Full Name"]').value.trim();
+            const email = form.querySelector('input[placeholder="Enter Email Address"]').value.trim();
+            const phone = form.querySelector('input[placeholder="Enter Phone Number"]').value.trim();
+            const subject = document.getElementById('subject').value;
+            const message = form.querySelector('textarea').value.trim();
+
+            const waText = `Hello The Fitness Time Gym! I would like to send a contact message.\n\n*Name:* ${name}\n*Email:* ${email}\n*Phone:* ${phone}\n*Subject Topic:* ${subject}\n*Message:* ${message}`;
+            const targetPhone = "923112447707";
+            const encoded = encodeURIComponent(waText);
+            
+            window.open(`https://wa.me/${targetPhone}?text=${encoded}`, '_blank');
+            form.reset();
+        }
+    </script>
+</body>
+</html>

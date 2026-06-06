@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE FITNESS TIME GYM - Luxury Premium Fitness Brand</title>
+    <meta name="description" content="Welcome to The Fitness Time Gym, the premier luxury fitness club in Nazimabad, Karachi. State-of-the-art facilities, expert personal trainers, and customized result-oriented programs.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="pages/about.html">About</a></li>
+                    <li><a href="pages/services.html">Services</a></li>
+                    <li><a href="pages/membership.html">Membership</a></li>
+                    <li><a href="pages/gallery.html">Gallery</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sticky Join Button -->
+    <button class="sticky-join-btn" id="stickyJoinBtn">
+        <i class="fab fa-whatsapp"></i> Join Now
+    </button>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Parallax Background Glows -->
+        <div class="hero-parallax-bg"></div>
+        
+        <div class="container">
+            <!-- Center Headline Title -->
+            <div class="hero-headline-block">
+                <h1 class="hero-title">SCULPT <span>YOUR</span> BODY</h1>
+                <h1 class="hero-title title-secondary">ELEVATE <span>YOUR</span> SPIRIT</h1>
+            </div>
+
+            <!-- Center Athlete Cut-out -->
+            <div class="hero-athlete-wrapper">
+                <img src="assets/muscular_man.png" alt="The Fitness Time Gym Muscle Athlete" class="hero-athlete-img">
+                
+                <!-- Floating Stats Badges -->
+                <div class="hero-badge badge-top-left">
+                    <i class="fas fa-clock"></i>
+                    <div class="badge-text">
+                        <span class="badge-val">1.5</span>
+                        <span class="badge-lbl">Hours</span>
+                    </div>
+                </div>
+                <div class="hero-badge badge-bottom-left">
+                    <i class="fas fa-dumbbell"></i>
+                    <div class="badge-text">
+                        <span class="badge-val">5</span>
+                        <span class="badge-lbl">Sets</span>
+                    </div>
+                </div>
+                <div class="hero-badge badge-top-right">
+                    <i class="fas fa-fire"></i>
+                    <div class="badge-text">
+                        <span class="badge-val">550</span>
+                        <span class="badge-lbl">Kcal</span>
+                    </div>
+                </div>
+                <div class="hero-badge badge-bottom-right">
+                    <i class="fas fa-running"></i>
+                    <div class="badge-text">
+                        <span class="badge-val">20</span>
+                        <span class="badge-lbl">Fitness</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Bottom Content Footer -->
+            <div class="hero-footer-block">
+                <!-- Left: Avatars Stack -->
+                <div class="hero-members-stack">
+                    <div class="avatar-stack">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=80" alt="Member Avatar">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=80" alt="Member Avatar">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=80" alt="Member Avatar">
+                    </div>
+                    <div class="members-text">
+                        <h4>15k+</h4>
+                        <p>Happy Spirits</p>
+                    </div>
+                </div>
+                
+                <!-- Right: Let's Start Capsule Button -->
+                <div class="hero-cta-capsule" onclick="inquireMembership('Premium')">
+                    <span>LET'S START</span>
+                    <i class="fas fa-circle-arrow-right"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Brands Logo Strip -->
+        <div class="brands-logo-strip">
+            <div class="container brands-wrapper">
+                <div class="brand-logo"><i class="fab fa-stripe-s"></i> ADIDAS</div>
+                <div class="brand-logo"><i class="fab fa-redhat"></i> PUMA</div>
+                <div class="brand-logo"><i class="fas fa-mountain"></i> NORTH FACE</div>
+                <div class="brand-logo"><i class="fas fa-shield-halved"></i> UNDER ARMOUR</div>
+                <div class="brand-logo"><i class="fab fa-r-project"></i> REEBOK</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Rotating Showcase Section -->
+    <section class="slider-3d-section">
+        <div class="container slider-3d-outer">
+            <div class="section-header">
+                <span class="section-label">3D GALLERY</span>
+                <h2>Elite 3D Showcase</h2>
+                <p>Drag the cards or click navigation arrows to rotate our cinematic gym training displays in a 3D cylindrical space.</p>
+            </div>
+            
+            <div class="slider-3d-container">
+                <!-- 3D Navigation Arrows -->
+                <div class="slider-3d-nav">
+                    <button class="slider-3d-arrow" id="prev3D" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-3d-arrow" id="next3D" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <!-- Rotating Box -->
+                <div class="slider-3d-box" id="slider3D">
+                    <div class="slider-3d-item" style="--position: 1;"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=400" alt="Cardio Training Area"></div>
+                    <div class="slider-3d-item" style="--position: 2;"><img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&q=80&w=400" alt="Free Weights Station"></div>
+                    <div class="slider-3d-item" style="--position: 3;"><img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&q=80&w=400" alt="Crossfit Lifting Cage"></div>
+                    <div class="slider-3d-item" style="--position: 4;"><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&q=80&w=400" alt="Premium Cable Isolation"></div>
+                    <div class="slider-3d-item" style="--position: 5;"><img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&q=80&w=400" alt="Kettlebell Functional Stacks"></div>
+                    <div class="slider-3d-item" style="--position: 6;"><img src="https://images.unsplash.com/photo-1571008887538-b36bb32f4571?auto=format&fit=crop&q=80&w=400" alt="Assault Bikes Area"></div>
+                    <div class="slider-3d-item" style="--position: 7;"><img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&q=80&w=400" alt="Yoga Mobility Zone"></div>
+                    <div class="slider-3d-item" style="--position: 8;"><img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80&w=400" alt="Leg Press Isolation"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitness Programs Section -->
+    <section class="fitness-programs" style="padding: 100px 0;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">OUR PROGRAMS</span>
+                <h2>Transformative Workouts</h2>
+                <p>Tailored programs designed to shape your body, improve fitness parameters, and fuel a high-energy lifestyle.</p>
+            </div>
+            <div class="programs-grid">
+                <div class="card-luxury program-card">
+                    <div class="icon-glow">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Muscle Building</h3>
+                    <p>Intensive weightlifting and progressive overload techniques under professional coaching to build clean lean muscle mass.</p>
+                </div>
+                <div class="card-luxury program-card">
+                    <div class="icon-glow">
+                        <i class="fas fa-weight-scale"></i>
+                    </div>
+                    <h3>Weight Loss</h3>
+                    <p>Customized fat-burning cardio and resistance training coupled with strategic meal plans for rapid weight reduction.</p>
+                </div>
+                <div class="card-luxury program-card">
+                    <div class="icon-glow">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Cardio & HIIT</h3>
+                    <p>High-energy cardio routines and functional circuits to optimize heart health, burn massive calories, and improve endurance.</p>
+                </div>
+                <div class="card-luxury program-card">
+                    <div class="icon-glow">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Personal Training</h3>
+                    <p>Private 1-on-1 sessions with custom workout logs, tailored form adjustments, and daily accountability checks.</p>
+                </div>
+                <div class="card-luxury program-card">
+                    <div class="icon-glow">
+                        <i class="fas fa-female"></i>
+                    </div>
+                    <h3>Women Fitness</h3>
+                    <p>Specialized strength, core development, and conditioning classes in a dedicated, supportive gym zone.</p>
+                </div>
+                <div class="card-luxury program-card">
+                    <div class="icon-glow">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Strength Training</h3>
+                    <p>Heavy compound movements, grip training, and core stability drills to elevate your peak physical strength parameters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section class="bmi-calculator">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">FITNESS ASSESSMENT</span>
+                <h2>Calculate Your Body Mass Index</h2>
+                <p>Calculate your BMI to analyze your body mass rating and map out the ideal fitness pathway.</p>
+            </div>
+            <div class="bmi-wrapper">
+                <div class="bmi-form-wrapper">
+                    <form class="bmi-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="weight">Weight (kg)</label>
+                                <input type="number" id="weight" placeholder="Enter weight in kg" required min="30" max="250">
+                            </div>
+                            <div class="form-group">
+                                <label for="height">Height (cm)</label>
+                                <input type="number" id="height" placeholder="Enter height in cm" required min="100" max="250">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="age">Age</label>
+                                <input type="number" id="age" placeholder="Enter age" required min="12" max="100">
+                            </div>
+                            <div class="form-group">
+                                <label for="gender">Gender</label>
+                                <select id="gender">
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="button" class="btn btn-primary" onclick="calculateBMI()">CALCULATE BMI</button>
+                    </form>
+                </div>
+                
+                <div id="bmiResult" class="bmi-result-card" style="display: none;">
+                    <h3>Your Results</h3>
+                    <div class="bmi-val-glow" id="bmiValue">0.0</div>
+                    <span class="bmi-category-badge" id="bmiCategory">Category</span>
+                    <p class="bmi-advice" id="bmiAdvice">Enter your metrics to receive personalized fitness tips.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Pricing Packages -->
+    <section class="membership-packages">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">MEMBERSHIPS</span>
+                <h2>Sleek Luxury Pricing Plans</h2>
+                <p>Choose the level of access that aligns with your athletic ambitions. Direct WhatsApp support for quick confirmations.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Basic Card -->
+                <div class="pricing-card card-luxury">
+                    <div>
+                        <h3>Basic</h3>
+                        <p class="pricing-desc">Perfect for gym enthusiasts seeking self-guided training sessions.</p>
+                        <div class="price">
+                            <span class="currency">PKR</span>2,999<span class="period">/month</span>
+                        </div>
+                        <p class="price-subinfo">Registration Fee: PKR 1,500 (One-time)</p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Standard Gym Floor Access</li>
+                            <li><i class="fas fa-check"></i> Cardio Machines & Free Weights</li>
+                            <li><i class="fas fa-check"></i> Locker Room & Locker Access</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Personal Training Session</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Advanced Diet Planning</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary" onclick="inquireMembership('Basic')">CHOOSE BASIC</button>
+                </div>
+                <!-- Premium Card (Most Popular) -->
+                <div class="pricing-card card-luxury featured">
+                    <span class="card-badge">MOST POPULAR</span>
+                    <div>
+                        <h3>Premium</h3>
+                        <p class="pricing-desc">The ultimate package to speed up goals with custom assessments.</p>
+                        <div class="price">
+                            <span class="currency">PKR</span>4,999<span class="period">/month</span>
+                        </div>
+                        <p class="price-subinfo">Registration Fee: Free (Promotional)</p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 24/7 Premium Gym Floor Access</li>
+                            <li><i class="fas fa-check"></i> Cardio, Weights & HIIT Zones</li>
+                            <li><i class="fas fa-check"></i> Locker, Shower & Steam Access</li>
+                            <li><i class="fas fa-check"></i> 4 Trainer-Guided Sessions / month</li>
+                            <li><i class="fas fa-check"></i> Custom Diet & Workout Routine</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary" onclick="inquireMembership('Premium')">CHOOSE PREMIUM</button>
+                </div>
+                <!-- Elite Card -->
+                <div class="pricing-card card-luxury">
+                    <div>
+                        <h3>Elite</h3>
+                        <p class="pricing-desc">Designed for serious transformation with a dedicated personal coach.</p>
+                        <div class="price">
+                            <span class="currency">PKR</span>8,999<span class="period">/month</span>
+                        </div>
+                        <p class="price-subinfo">Registration Fee: Free</p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All-Access VIP Pass & 24/7 Facility Use</li>
+                            <li><i class="fas fa-check"></i> Unlimited 1-on-1 Personal Coaching</li>
+                            <li><i class="fas fa-check"></i> Weekly Body Composition Analysis</li>
+                            <li><i class="fas fa-check"></i> Priority Booking for Group Classes</li>
+                            <li><i class="fas fa-check"></i> Custom Daily Nutrition & Hydration Logs</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary" onclick="inquireMembership('Elite')">CHOOSE ELITE</button>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <p style="color: var(--muted-text); font-size: 15px;">Want a custom package or corporate discount? <a href="pages/membership.html" style="color: var(--primary-red); font-weight: 700; text-decoration: none;">View Detailed Comparison Table <i class="fas fa-arrow-right" style="font-size: 12px; margin-left: 5px;"></i></a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Transformation Showcase (Before After Slider) -->
+    <section class="transformation">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">SHOWCASE</span>
+                <h2>Real Client Transformations</h2>
+                <p>Slide to witness visual proof of our members' dedication and the results achieved through expert coaching.</p>
+            </div>
+            
+            <div class="transformation-wrapper">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="transformation-card">
+                                <div class="before-after-container">
+                                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&q=80&w=600" alt="Before Journey" class="before-img">
+                                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80&w=600" alt="After Gym Fitness Results" class="after-img">
+                                    <div class="slider-divider"></div>
+                                    <div class="slider-button"><i class="fas fa-arrows-left-right"></i></div>
+                                    <input type="range" min="0" max="100" value="50" class="slider-input" aria-label="Before after slider">
+                                </div>
+                                <div class="transformation-info">
+                                    <span class="metrics">-25 KG FAT LOSS</span>
+                                    <h3>Ali's Transformation</h3>
+                                    <p>"The structure provided by The Fitness Time Gym changed everything for me. The weight loss coaching program set clear workout schedules and nutritional goals. I managed to lose 25 kg in just 4 months safely."</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="transformation-card">
+                                <div class="before-after-container">
+                                    <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&q=80&w=600" alt="Before Journey" class="before-img">
+                                    <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&q=80&w=600" alt="After Gym Fitness Results" class="after-img">
+                                    <div class="slider-divider"></div>
+                                    <div class="slider-button"><i class="fas fa-arrows-left-right"></i></div>
+                                    <input type="range" min="0" max="100" value="50" class="slider-input" aria-label="Before after slider">
+                                </div>
+                                <div class="transformation-info">
+                                    <span class="metrics">+12 KG LEAN MUSCLE</span>
+                                    <h3>Fatima's Success Story</h3>
+                                    <p>"I wanted to build lean muscle tone and strength, but was hesitant about weightlifting. The female fitness coach guided me through a periodized strength program, leading to amazing visual and fitness results."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-pagination" style="bottom: 10px !important;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expert Trainers Section -->
+    <section class="trainers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">TEAM</span>
+                <h2>Meet Our Certified Coaching Elite</h2>
+                <p>Our trainers possess international certifications and real-world experience to guide your progress step-by-step.</p>
+            </div>
+            <div class="trainers-grid">
+                <!-- Card 1 -->
+                <div class="trainer-card" onclick="openTrainerModal(0)">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&q=80&w=600" alt="Ahmed Khan Head Trainer">
+                        <div class="trainer-overlay">
+                            <span class="view-profile-badge">VIEW DETAILS</span>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Ahmed Khan</h3>
+                        <p class="specialty">Strength & Muscle Building</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="trainer-card" onclick="openTrainerModal(1)">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&q=80&w=600" alt="Sara Ali Women Specialist">
+                        <div class="trainer-overlay">
+                            <span class="view-profile-badge">VIEW DETAILS</span>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Sara Ali</h3>
+                        <p class="specialty">Women Fitness & Cardio</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="trainer-card" onclick="openTrainerModal(2)">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&q=80&w=600" alt="Hassan Malik Weight Loss Coach">
+                        <div class="trainer-overlay">
+                            <span class="view-profile-badge">VIEW DETAILS</span>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Hassan Malik</h3>
+                        <p class="specialty">Weight Loss Program</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="trainer-card" onclick="openTrainerModal(3)">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&q=80&w=600" alt="Fatima Khan Yoga Specialist">
+                        <div class="trainer-overlay">
+                            <span class="view-profile-badge">VIEW DETAILS</span>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Fatima Khan</h3>
+                        <p class="specialty">Yoga & Flexibility</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- State of the Art Equipment & Facilities -->
+    <section class="equipment">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">EQUIPMENT & AMENITIES</span>
+                <h2>State-of-the-Art Facilities</h2>
+                <p>Train on commercial strength stacks, free weight systems, and premium cardiovascular decks.</p>
+            </div>
+            <div class="equipment-grid">
+                <div class="equipment-item">
+                    <div class="equipment-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?auto=format&fit=crop&q=80&w=500" alt="Free Weights Area">
+                    </div>
+                    <h3>Free Weights Section</h3>
+                    <p>Heavy duty dumbbells up to 60kg, professional Olympic bars, power racks, and precision plates.</p>
+                </div>
+                <div class="equipment-item">
+                    <div class="equipment-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1571008887538-b36bb32f4571?auto=format&fit=crop&q=80&w=500" alt="Cardio Zone Deck">
+                    </div>
+                    <h3>Cardio Machines Zone</h3>
+                    <p>Equipped with commercial treadmills, cross-trainers, stairmasters, and stationary assault bikes.</p>
+                </div>
+                <div class="equipment-item">
+                    <div class="equipment-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&q=80&w=500" alt="Functional Crossfit Rig">
+                    </div>
+                    <h3>Functional Training Rig</h3>
+                    <p>Includes high-intensity battle ropes, gymnastics rings, kettlebells, medicine balls, and pull-up frames.</p>
+                </div>
+                <div class="equipment-item">
+                    <div class="equipment-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1598971639058-fab3c3109a00?auto=format&fit=crop&q=80&w=500" alt="Isolation Cable Machines">
+                    </div>
+                    <h3>Isolation Cable Racks</h3>
+                    <p>Multi-stack cable isolation machines, smith machines, and leg presses for muscle targeting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">ASSISTANCE</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Have query parameters? Find swift answers to questions regarding facilities, schedules, and billing cycles.</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Do you offer trial sessions for visitors?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer complimentary 1-day guest trial sessions for new visitors. You will need to show a valid CNIC at the reception desk to sign up.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What are the business hours of The Fitness Time Gym?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We are open daily from 6:00 AM - 11:30 PM. Members can access standard cardio decks and free-weight flooring during these timings.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Are locker rooms and shower zones accessible?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. Modern sanitized locker rooms, security locker keys, fresh shower cabins, and steam rooms are available for all active members.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>How can I register with a trainer on WhatsApp?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Simply click the "View Details" badge on the trainer card and click "Book a Session". This will compile details and send a WhatsApp request to us.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Maps & Location Details Section -->
+    <section class="location">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">LOCATION & DETAILS</span>
+                <h2>Visit Our State-of-the-Art Facility</h2>
+                <p>We are conveniently situated in the heart of Nazimabad. View coordinates, business hours, and instant routes below.</p>
+            </div>
+            <div class="map-container">
+                <iframe src="https://maps.google.com/maps?q=The%20Fitness%20Time%20Gym%2C%20Block%201%20Nazimabad%2C%20Karachi&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="The Fitness Time Gym Google Maps Location"></iframe>
+            </div>
+            <div class="location-info">
+                <div class="info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Address</h3>
+                    <p>H2/23C, Block 1, Nazimabad, Karachi, Pakistan</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Us</h3>
+                    <p><a href="tel:+923322291966">+92 332 2291966</a></p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Business Hours</h3>
+                    <p>Daily: 6:00 AM - 11:30 PM</p>
+                </div>
+                <div class="info-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp Chat</h3>
+                    <p><a href="https://wa.me/923322291966" target="_blank">+92 332 2291966</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Energy CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Build Your Elite Physique?</h2>
+            <p>Join Karachi's premium fitness family today and gain immediate floor access. Let's make every workout your victory.</p>
+            <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-top: 30px;">
+                <a href="https://wa.me/923322291966" target="_blank" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Chat On WhatsApp
+                </a>
+                <button class="btn btn-primary btn-lg" onclick="inquireMembership('Premium')">
+                    START TRANSFORMATION
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Inquiry Modal -->
+    <div id="joinModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <span class="close-btn" onclick="document.getElementById('joinModal').style.display='none'">&times;</span>
+            <h2 id="modalTitle">Membership Inquiry</h2>
+            <form id="inquiryForm" onsubmit="submitInquiry(event)">
+                <input type="hidden" id="planType" value="Premium">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <label>Selected Package</label>
+                    <input type="text" id="planTypeDisplay" value="Premium Plan" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Additional Notes</label>
+                    <textarea placeholder="Your Message (Optional)" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit To WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Trainer Detail Modal -->
+    <div id="trainerModal" class="modal" role="dialog" aria-modal="true">
+        <div class="modal-content trainer-modal-content">
+            <span class="close-btn" onclick="document.getElementById('trainerModal').style.display='none'">&times;</span>
+            <div id="trainerModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo" style="margin-bottom: 20px; display: inline-flex;">
+                        <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                    </a>
+                    <p>Transform your physique and vitality under certified fitness educators. We deliver a high-energy luxury fitness ecosystem to support result-oriented training.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/about.html">About</a></li>
+                        <li><a href="pages/services.html">Services</a></li>
+                        <li><a href="pages/membership.html">Membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Subpages</h4>
+                    <ul>
+                        <li><a href="pages/gallery.html">Gallery Tours</a></li>
+                        <li><a href="pages/contact.html">Contact Us</a></li>
+                        <li><a href="pages/membership.html#comparison">Plans Table</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Official Contacts</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Block 1, Nazimabad, Karachi</li>
+                        <li><i class="fas fa-phone"></i> +92 332 2291966</li>
+                        <li><i class="fab fa-whatsapp"></i> +92 332 2291966</li>
+                        <li><i class="fas fa-envelope"></i> info@thefitnesstime.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Fitness Time Gym. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

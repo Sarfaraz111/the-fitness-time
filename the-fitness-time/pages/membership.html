@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Plans - THE FITNESS TIME GYM</title>
+    <meta name="description" content="Choose your perfect membership plan at The Fitness Time Gym. Premium options for basic floor access, group fitness classes, and custom elite personal coaching.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="membership.html" class="active">Membership</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero Banner -->
+    <header class="page-header" style="background-image: url('https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&q=80&w=1600');">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 0;">
+                <span class="section-label">Investment</span>
+                <h2>Choose Your Perfect Plan</h2>
+                <p>Flexible membership levels designed to accommodate various workout regimens and athletic goals. WhatsApp confirmations on checkout.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pricing Packages Section -->
+    <section style="padding: 100px 0; background: var(--dark-bg);">
+        <div class="container">
+            <div class="pricing-grid">
+                <!-- Basic Card -->
+                <div class="pricing-card card-luxury">
+                    <div>
+                        <h3>Basic</h3>
+                        <p class="pricing-desc">Perfect for gym enthusiasts seeking self-guided training sessions.</p>
+                        <div class="price">
+                            <span class="currency">PKR</span>2,999<span class="period">/month</span>
+                        </div>
+                        <p class="price-subinfo">Registration Fee: PKR 1,500 (One-time)</p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Standard Gym Floor Access</li>
+                            <li><i class="fas fa-check"></i> Cardio Machines & Free Weights</li>
+                            <li><i class="fas fa-check"></i> Locker Room & Locker Access</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Personal Training Session</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Advanced Diet Planning</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary" onclick="inquireMembership('Basic')">SELECT BASIC</button>
+                </div>
+                
+                <!-- Premium Card (Featured) -->
+                <div class="pricing-card card-luxury featured">
+                    <span class="card-badge">MOST POPULAR</span>
+                    <div>
+                        <h3>Premium</h3>
+                        <p class="pricing-desc">The ultimate package to speed up goals with custom assessments.</p>
+                        <div class="price">
+                            <span class="currency">PKR</span>4,999<span class="period">/month</span>
+                        </div>
+                        <p class="price-subinfo">Registration Fee: Free (Promotional)</p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 24/7 Premium Gym Floor Access</li>
+                            <li><i class="fas fa-check"></i> Cardio, Weights & HIIT Zones</li>
+                            <li><i class="fas fa-check"></i> Locker, Shower & Steam Access</li>
+                            <li><i class="fas fa-check"></i> 4 Trainer-Guided Sessions / month</li>
+                            <li><i class="fas fa-check"></i> Custom Diet & Workout Routine</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary" onclick="inquireMembership('Premium')">SELECT PREMIUM</button>
+                </div>
+
+                <!-- Elite Card -->
+                <div class="pricing-card card-luxury">
+                    <div>
+                        <h3>Elite</h3>
+                        <p class="pricing-desc">Designed for serious transformation with a dedicated personal coach.</p>
+                        <div class="price">
+                            <span class="currency">PKR</span>8,999<span class="period">/month</span>
+                        </div>
+                        <p class="price-subinfo">Registration Fee: Free</p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> All-Access VIP Pass & 24/7 Facility Use</li>
+                            <li><i class="fas fa-check"></i> Unlimited 1-on-1 Personal Coaching</li>
+                            <li><i class="fas fa-check"></i> Weekly Body Composition Analysis</li>
+                            <li><i class="fas fa-check"></i> Priority Booking for Group Classes</li>
+                            <li><i class="fas fa-check"></i> Custom Daily Nutrition & Hydration Logs</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary" onclick="inquireMembership('Elite')">SELECT ELITE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table Section -->
+    <section id="comparison" style="padding: 100px 0; background: var(--secondary-bg);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">DETAILS</span>
+                <h2>Detailed Package Comparison</h2>
+                <p>Analyze feature-by-feature parameters of our luxury programs to choose the perfect athletic level.</p>
+            </div>
+            
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Premium Features</th>
+                            <th style="text-align: center;">Basic</th>
+                            <th style="text-align: center;" class="highlight">Premium</th>
+                            <th style="text-align: center;">Elite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Gym Access Hours</td>
+                            <td style="text-align: center; color: var(--muted-text);">Daily: 6AM - 11PM</td>
+                            <td style="text-align: center;" class="highlight">24/7 Unlimited</td>
+                            <td style="text-align: center;">24/7 Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Equipment Access (Weights & Cardio)</td>
+                            <td style="text-align: center;"><i class="fas fa-check"></i></td>
+                            <td style="text-align: center;" class="highlight"><i class="fas fa-check"></i></td>
+                            <td style="text-align: center;"><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Sanitized Showers & Change Rooms</td>
+                            <td style="text-align: center;"><i class="fas fa-check"></i></td>
+                            <td style="text-align: center;" class="highlight"><i class="fas fa-check"></i></td>
+                            <td style="text-align: center;"><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Personal Trainer Inductions</td>
+                            <td style="text-align: center; color: var(--muted-text);">1-time Induction</td>
+                            <td style="text-align: center;" class="highlight">4 Sessions / month</td>
+                            <td style="text-align: center;">Unlimited 1-on-1 Coaching</td>
+                        </tr>
+                        <tr>
+                            <td>Dietary Guidance & Macronutrient Logs</td>
+                            <td style="text-align: center;"><i class="fas fa-times"></i></td>
+                            <td style="text-align: center;" class="highlight"><i class="fas fa-check"></i></td>
+                            <td style="text-align: center;"><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Sauna & Steam Room Access</td>
+                            <td style="text-align: center;"><i class="fas fa-times"></i></td>
+                            <td style="text-align: center;" class="highlight"><i class="fas fa-check"></i></td>
+                            <td style="text-align: center;"><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Body Composition Machinery Scans</td>
+                            <td style="text-align: center;"><i class="fas fa-times"></i></td>
+                            <td style="text-align: center; color: var(--muted-text);" class="highlight">Monthly Scan</td>
+                            <td style="text-align: center;">Weekly Scan</td>
+                        </tr>
+                        <tr>
+                            <td>Group Fitness Priority Reserves</td>
+                            <td style="text-align: center;"><i class="fas fa-times"></i></td>
+                            <td style="text-align: center;"><i class="fas fa-times"></i></td>
+                            <td style="text-align: center;"><i class="fas fa-check"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" style="background: var(--dark-bg);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">ASSISTANCE</span>
+                <h2>Membership FAQs</h2>
+                <p>Read commonly asked query parameters regarding membership freezing policies, billing dates, and cancellation requirements.</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Can I pause or freeze my membership plan?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. Premium and Elite plan holders can freeze their memberships for up to 30 days per calendar year. Freezing requests must be submitted to the gym administration via email or WhatsApp 5 days in advance.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Is there a contract or cancellation penalty?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our monthly memberships run on a month-to-month cycle without contract lock-ins. You can cancel your membership at any point before your next billing date without incurring cancellation fees.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What payment modes do you accept at the club?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept Cash payments, Debit/Credit Card swipes, Bank Transfers, and mobile payment platforms (EasyPaisa/JazzCash). Account numbers will be shared during registration confirmation.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Are corporate discounts available for groups?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer group rates and corporate discounts for teams of 5 or more members. Please submit corporate inquiries via the Contact subpage or WhatsApp us directly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Invest in Your Health?</h2>
+            <p>Initiate your registration inquiry on WhatsApp to lock in your promotional rates today.</p>
+            <button class="btn btn-primary btn-lg" onclick="inquireMembership('Premium')">JOIN THE FITNESS CLUB</button>
+        </div>
+    </section>
+
+    <!-- Membership Inquiry Modal -->
+    <div id="joinModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <span class="close-btn" onclick="document.getElementById('joinModal').style.display='none'">&times;</span>
+            <h2 id="modalTitle">Membership Inquiry</h2>
+            <form id="inquiryForm" onsubmit="submitInquiry(event)">
+                <input type="hidden" id="planType" value="Premium">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <label>Selected Package</label>
+                    <input type="text" id="planTypeDisplay" value="Premium Plan" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Additional Notes</label>
+                    <textarea placeholder="Your Message (Optional)" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit To WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="../index.html" class="logo" style="margin-bottom: 20px; display: inline-flex;">
+                        <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                    </a>
+                    <p>Transform your physique and vitality under certified fitness educators. We deliver a high-energy luxury fitness ecosystem to support result-oriented training.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Subpages</h4>
+                    <ul>
+                        <li><a href="gallery.html">Gallery Tours</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="membership.html#comparison">Plans Table</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Official Contacts</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Block 1, Nazimabad, Karachi</li>
+                        <li><i class="fas fa-phone"></i> +92 332 2291966</li>
+                        <li><i class="fab fa-whatsapp"></i> +92 332 2291966</li>
+                        <li><i class="fas fa-envelope"></i> info@thefitnesstime.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Fitness Time Gym. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

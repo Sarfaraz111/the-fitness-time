@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - THE FITNESS TIME GYM</title>
+    <meta name="description" content="Explore our premium fitness services in Karachi including Muscle Building, weight loss programs, HIIT cardio, personal training, and women's fitness.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="membership.html">Membership</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero Banner -->
+    <header class="page-header" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=1600');">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 0;">
+                <span class="section-label">Offerings</span>
+                <h2>Premium Fitness Services</h2>
+                <p>Comprehensive, result-oriented workout programs designed by certified experts to reach specific health and physique targets.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Grid Section -->
+    <section style="padding: 100px 0; background: var(--dark-bg);">
+        <div class="container">
+            <div class="grid-3">
+                <!-- Weight Loss -->
+                <div class="card-luxury" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div class="icon-glow"><i class="fas fa-weight-scale"></i></div>
+                        <h3 style="font-size: 24px; margin-bottom: 15px; text-transform: uppercase; text-align: center;">Weight Loss</h3>
+                        <p style="color: var(--muted-text); font-size: 14px; margin-bottom: 25px; text-align: center;">
+                            Scientific calorie-deficit workouts combining steady-state cardio and resistance intervals. Supported by metabolic tracking and sustainable nutrition logs.
+                        </p>
+                        <div style="background: rgba(255,255,255,0.02); padding: 20px; border-radius: var(--border-radius-sm); margin-bottom: 25px; border: 1px solid var(--border-color);">
+                            <p style="color: var(--primary-red); font-family: var(--font-headings); font-weight: 800; font-size: 13px; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.5px;">What's Included:</p>
+                            <ul style="list-style: none; font-size: 13px; color: var(--muted-text);">
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Daily Caloric Goal Sheets</li>
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>HIIT and Metabolic Circuits</li>
+                                <li><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Weekly Body Measurement Track</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="sendServiceWhatsApp('Weight Loss')">INQUIRE PROGRAM</button>
+                </div>
+
+                <!-- Muscle Building -->
+                <div class="card-luxury" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div class="icon-glow"><i class="fas fa-dumbbell"></i></div>
+                        <h3 style="font-size: 24px; margin-bottom: 15px; text-transform: uppercase; text-align: center;">Muscle Building</h3>
+                        <p style="color: var(--muted-text); font-size: 14px; margin-bottom: 25px; text-align: center;">
+                            Hypertrophy training routines leveraging target progressive overload, mechanical tension techniques, and optimal compound lifts.
+                        </p>
+                        <div style="background: rgba(255,255,255,0.02); padding: 20px; border-radius: var(--border-radius-sm); margin-bottom: 25px; border: 1px solid var(--border-color);">
+                            <p style="color: var(--primary-red); font-family: var(--font-headings); font-weight: 800; font-size: 13px; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.5px;">What's Included:</p>
+                            <ul style="list-style: none; font-size: 13px; color: var(--muted-text);">
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Strength & Form Diagnostics</li>
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Protein Intake Custom Models</li>
+                                <li><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Advanced Log Book Support</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="sendServiceWhatsApp('Muscle Building')">INQUIRE PROGRAM</button>
+                </div>
+
+                <!-- Cardio Training -->
+                <div class="card-luxury" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div class="icon-glow"><i class="fas fa-running"></i></div>
+                        <h3 style="font-size: 24px; margin-bottom: 15px; text-transform: uppercase; text-align: center;">Cardio & HIIT</h3>
+                        <p style="color: var(--muted-text); font-size: 14px; margin-bottom: 25px; text-align: center;">
+                            Optimize cardiovascular capacity, increase V02 max limits, and burn fat reserves using commercial-grade spin and speed-treadmills.
+                        </p>
+                        <div style="background: rgba(255,255,255,0.02); padding: 20px; border-radius: var(--border-radius-sm); margin-bottom: 25px; border: 1px solid var(--border-color);">
+                            <p style="color: var(--primary-red); font-family: var(--font-headings); font-weight: 800; font-size: 13px; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.5px;">What's Included:</p>
+                            <ul style="list-style: none; font-size: 13px; color: var(--muted-text);">
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Heart Rate Threshold Checks</li>
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Assault Bike & Rowing Circuits</li>
+                                <li><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Stamina Progression Charts</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="sendServiceWhatsApp('Cardio Training')">INQUIRE PROGRAM</button>
+                </div>
+
+                <!-- Personal Training -->
+                <div class="card-luxury" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div class="icon-glow"><i class="fas fa-user-tie"></i></div>
+                        <h3 style="font-size: 24px; margin-bottom: 15px; text-transform: uppercase; text-align: center;">Personal Training</h3>
+                        <p style="color: var(--muted-text); font-size: 14px; margin-bottom: 25px; text-align: center;">
+                            One-on-one session layouts tailored strictly to your anatomical parameters. Real-time form coaching, injury rehab setups, and continuous motivation.
+                        </p>
+                        <div style="background: rgba(255,255,255,0.02); padding: 20px; border-radius: var(--border-radius-sm); margin-bottom: 25px; border: 1px solid var(--border-color);">
+                            <p style="color: var(--primary-red); font-family: var(--font-headings); font-weight: 800; font-size: 13px; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.5px;">What's Included:</p>
+                            <ul style="list-style: none; font-size: 13px; color: var(--muted-text);">
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Dedicated Personal Trainer</li>
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Flexible Scheduling Panels</li>
+                                <li><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Direct WhatsApp Log Audits</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="sendServiceWhatsApp('Personal Training')">INQUIRE PROGRAM</button>
+                </div>
+
+                <!-- Women Fitness -->
+                <div class="card-luxury" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div class="icon-glow"><i class="fas fa-female"></i></div>
+                        <h3 style="font-size: 24px; margin-bottom: 15px; text-transform: uppercase; text-align: center;">Women Fitness</h3>
+                        <p style="color: var(--muted-text); font-size: 14px; margin-bottom: 25px; text-align: center;">
+                            Focused conditioning classes designed for toning, lower body development, and postural realignment, in a supportive and dedicated environment.
+                        </p>
+                        <div style="background: rgba(255,255,255,0.02); padding: 20px; border-radius: var(--border-radius-sm); margin-bottom: 25px; border: 1px solid var(--border-color);">
+                            <p style="color: var(--primary-red); font-family: var(--font-headings); font-weight: 800; font-size: 13px; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.5px;">What's Included:</p>
+                            <ul style="list-style: none; font-size: 13px; color: var(--muted-text);">
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Certified Female Gym Coaches</li>
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Safe Separation Gym Flooring</li>
+                                <li><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Group Strength Workshops</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="sendServiceWhatsApp('Women Fitness')">INQUIRE PROGRAM</button>
+                </div>
+
+                <!-- Strength Training -->
+                <div class="card-luxury" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <div class="icon-glow"><i class="fas fa-bolt"></i></div>
+                        <h3 style="font-size: 24px; margin-bottom: 15px; text-transform: uppercase; text-align: center;">Strength Training</h3>
+                        <p style="color: var(--muted-text); font-size: 14px; margin-bottom: 25px; text-align: center;">
+                            Form development on major compounds: deadlifts, squats, bench press, and overhead presses. Engineered for peak neural adaptation and density.
+                        </p>
+                        <div style="background: rgba(255,255,255,0.02); padding: 20px; border-radius: var(--border-radius-sm); margin-bottom: 25px; border: 1px solid var(--border-color);">
+                            <p style="color: var(--primary-red); font-family: var(--font-headings); font-weight: 800; font-size: 13px; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.5px;">What's Included:</p>
+                            <ul style="list-style: none; font-size: 13px; color: var(--muted-text);">
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Powerlifting Compound Checkups</li>
+                                <li style="margin-bottom: 6px;"><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Joint Safety & Mobility Drills</li>
+                                <li><i class="fas fa-check" style="color: var(--primary-red); margin-right: 8px;"></i>Core Stabilization Sequences</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="sendServiceWhatsApp('Strength Training')">INQUIRE PROGRAM</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services list -->
+    <section style="padding: 100px 0; background: var(--secondary-bg);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">WELLNESS AMENITIES</span>
+                <h2>Included Luxury Amenities</h2>
+                <p>Enjoy secondary features designed to simplify recovery, monitor markers, and support a healthy experience.</p>
+            </div>
+            <div class="grid-3">
+                <div style="display: flex; gap: 20px; align-items: start;">
+                    <div style="flex-shrink: 0; background: rgba(255, 30, 39, 0.1); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,30,39,0.2);">
+                        <i class="fas fa-utensils" style="color: var(--primary-red); font-size: 20px;"></i>
+                    </div>
+                    <div>
+                        <h3 style="margin-bottom: 8px; font-size: 20px; text-transform: uppercase;">Nutrition Counseling</h3>
+                        <p style="color: var(--muted-text); font-size: 14px;">Licensed fitness nutritionists map out daily caloric counts, hydration guides, and supplement timelines.</p>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 20px; align-items: start;">
+                    <div style="flex-shrink: 0; background: rgba(255, 30, 39, 0.1); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,30,39,0.2);">
+                        <i class="fas fa-spa" style="color: var(--primary-red); font-size: 20px;"></i>
+                    </div>
+                    <div>
+                        <h3 style="margin-bottom: 8px; font-size: 20px; text-transform: uppercase;">Recovery Steam Room</h3>
+                        <p style="color: var(--muted-text); font-size: 14px;">Decompress muscle bundles, stimulate local blood flow, and purge metabolic toxins in standard steam zones.</p>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 20px; align-items: start;">
+                    <div style="flex-shrink: 0; background: rgba(255, 30, 39, 0.1); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,30,39,0.2);">
+                        <i class="fas fa-dna" style="color: var(--primary-red); font-size: 20px;"></i>
+                    </div>
+                    <div>
+                        <h3 style="margin-bottom: 8px; font-size: 20px; text-transform: uppercase;">Body Composition Scan</h3>
+                        <p style="color: var(--muted-text); font-size: 14px;">Utilize high-precision scanning machinery to calculate lean skeletal mass, water distributions, and local fat index rates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Experience Premium Physical Optimization</h2>
+            <p>Select your gym membership plan today and register for dedicated training access.</p>
+            <a href="membership.html" class="btn btn-primary btn-lg">EXPLORE MEMBERSHIP OPTIONS</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="../index.html" class="logo" style="margin-bottom: 20px; display: inline-flex;">
+                        <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                    </a>
+                    <p>Transform your physique and vitality under certified fitness educators. We deliver a high-energy luxury fitness ecosystem to support result-oriented training.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Subpages</h4>
+                    <ul>
+                        <li><a href="gallery.html">Gallery Tours</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="membership.html#comparison">Plans Table</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Official Contacts</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Block 1, Nazimabad, Karachi</li>
+                        <li><i class="fas fa-phone"></i> +92 332 2291966</li>
+                        <li><i class="fab fa-whatsapp"></i> +92 332 2291966</li>
+                        <li><i class="fas fa-envelope"></i> info@thefitnesstime.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Fitness Time Gym. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Hamburger mobile toggle logic
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+                const spans = hamburger.querySelectorAll('span');
+                if (navMenu.classList.contains('active')) {
+                    spans[0].style.transform = 'rotate(45deg) translate(5px, 6px)';
+                    spans[1].style.opacity = '0';
+                    spans[2].style.transform = 'rotate(-45deg) translate(5px, -6px)';
+                } else {
+                    spans[0].style.transform = 'none';
+                    spans[1].style.opacity = '1';
+                    spans[2].style.transform = 'none';
+                }
+            });
+        }
+
+        // WhatsApp Hook for specific service inquiries
+        function sendServiceWhatsApp(serviceName) {
+            const targetPhone = "923112447707";
+            const text = `Hello The Fitness Time Gym! I would like to inquire about details for the *${serviceName}* program. Please provide availability and packages.`;
+            const encoded = encodeURIComponent(text);
+            window.open(`https://wa.me/${targetPhone}?text=${encoded}`, '_blank');
+        }
+    </script>
+</body>
+</html>

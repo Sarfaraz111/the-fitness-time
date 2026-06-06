@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - THE FITNESS TIME GYM</title>
+    <meta name="description" content="View photo tours of The Fitness Time Gym. Explore our high-end weight lifting gear, spinning cardio zone, and real member workout transformations.">
+    <link class="styles" rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="membership.html">Membership</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero Banner -->
+    <header class="page-header" style="background-image: url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&q=80&w=1600');">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 0;">
+                <span class="section-label">Media Tour</span>
+                <h2>Explore Our Facilities</h2>
+                <p>Browse photos showcasing our premium training spaces, isolation gear stacks, and motivating group zones.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery Filter Buttons -->
+    <section style="padding: 50px 0 20px; text-align: center; background: var(--dark-bg);">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;" id="filterGroup">
+                <button class="btn btn-primary" onclick="localFilterGallery('all', this)">ALL TOURS</button>
+                <button class="btn btn-secondary" onclick="localFilterGallery('equipment', this)">EQUIPMENT</button>
+                <button class="btn btn-secondary" onclick="localFilterGallery('training', this)">TRAINING</button>
+                <button class="btn btn-secondary" onclick="localFilterGallery('cardio', this)">CARDIO</button>
+                <button class="btn btn-secondary" onclick="localFilterGallery('results', this)">RESULTS</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section style="padding: 30px 0 100px; background: var(--dark-bg);">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Equipment Images -->
+                <div class="gallery-item" data-category="equipment">
+                    <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&q=80&w=600" alt="Free Weights Area">
+                    <div class="gallery-overlay" onclick="openLightbox(this)">
+                        <i class="fas fa-expand"></i>
+                        <p>Dumbbell Section</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="equipment">
+                    <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&q=80&w=600" alt="Sleek Cable Stacks">
+                    <div class="gallery-overlay" onclick="openLightbox(this)">
+                        <i class="fas fa-expand"></i>
+                        <p>Barbell Racks</p>
+                    </div>
+                </div>
+
+                <!-- Training Images -->
+                <div class="gallery-item" data-category="training">
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&q=80&w=600" alt="1 on 1 Coaching">
+                    <div class="gallery-overlay" onclick="openLightbox(this)">
+                        <i class="fas fa-expand"></i>
+                        <p>Personal Strength Training</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="training">
+                    <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&q=80&w=600" alt="Squad Training Sessions">
+                    <div class="gallery-overlay" onclick="openLightbox(this)">
+                        <i class="fas fa-expand"></i>
+                        <p>Squat Coaching Sessions</p>
+                    </div>
+                </div>
+
+                <!-- Cardio Images -->
+                <div class="gallery-item" data-category="cardio">
+                    <img src="https://images.unsplash.com/photo-1571008887538-b36bb32f4571?auto=format&fit=crop&q=80&w=600" alt="Cardio Treadmill Section">
+                    <div class="gallery-overlay" onclick="openLightbox(this)">
+                        <i class="fas fa-expand"></i>
+                        <p>Cardio Zone Treadmills</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="cardio">
+                    <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&q=80&w=600" alt="Spinning Spin Bikes">
+                    <div class="gallery-overlay" onclick="openLightbox(this)">
+                        <i class="fas fa-expand"></i>
+                        <p>Assault Spin Bikes</p>
+                    </div>
+                </div>
+
+                <!-- Results Images -->
+                <div class="gallery-item" data-category="results">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80&w=600" alt="Visual Transformation Success">
+                    <div class="gallery-overlay" onclick="openLightbox(this)">
+                        <i class="fas fa-expand"></i>
+                        <p>Athletic Body Transformations</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="results">
+                    <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&q=80&w=600" alt="Fit Toned Abs Results">
+                    <div class="gallery-overlay" onclick="openLightbox(this)">
+                        <i class="fas fa-expand"></i>
+                        <p>Lean Physique Results</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="results">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&q=80&w=600" alt="Power Lifter Bench Results">
+                    <div class="gallery-overlay" onclick="openLightbox(this)">
+                        <i class="fas fa-expand"></i>
+                        <p>Peak Strength Achievement</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" onclick="closeLightbox()">
+        <div style="position: relative; width: 90%; max-width: 900px; display: flex; justify-content: center; align-items: center;" onclick="event.stopPropagation()">
+            <img id="lightboxImage" src="" alt="Zoomed View">
+            <button onclick="closeLightbox()" style="position: absolute; top: 20px; right: 20px; background: rgba(7, 8, 9, 0.8); border: none; width: 44px; height: 44px; border-radius: 50%; cursor: pointer; font-size: 24px; color: #FFFFFF; display: flex; align-items: center; justify-content: center; transition: all 0.3s; border: 1px solid rgba(255,255,255,0.1);"><i class="fas fa-times" style="font-size: 16px;"></i></button>
+        </div>
+    </div>
+
+    <!-- Call to Action Banner -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Witness Your Own Results?</h2>
+            <p>Schedule a quick facility tour or start training today with our introductory package.</p>
+            <a href="contact.html" class="btn btn-primary btn-lg">GET IN TOUCH NOW</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="../index.html" class="logo" style="margin-bottom: 20px; display: inline-flex;">
+                        <i class="fas fa-dumbbell"></i> The Fitness Time Gym
+                    </a>
+                    <p>Transform your physique and vitality under certified fitness educators. We deliver a high-energy luxury fitness ecosystem to support result-oriented training.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Subpages</h4>
+                    <ul>
+                        <li><a href="gallery.html">Gallery Tours</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="membership.html#comparison">Plans Table</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Official Contacts</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Block 1, Nazimabad, Karachi</li>
+                        <li><i class="fas fa-phone"></i> +92 332 2291966</li>
+                        <li><i class="fab fa-whatsapp"></i> +92 332 2291966</li>
+                        <li><i class="fas fa-envelope"></i> info@thefitnesstime.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Fitness Time Gym. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        // Local Filter Gallery function
+        function localFilterGallery(category, clickedBtn) {
+            const items = document.querySelectorAll('.gallery-item');
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 50);
+                } else {
+                    item.style.display = 'none';
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.95)';
+                }
+            });
+
+            // Update button visual states
+            const buttons = document.querySelectorAll('#filterGroup button');
+            buttons.forEach(btn => {
+                btn.className = 'btn btn-secondary';
+            });
+            clickedBtn.className = 'btn btn-primary';
+        }
+    </script>
+</body>
+</html>
